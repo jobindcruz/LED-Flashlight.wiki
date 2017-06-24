@@ -2,7 +2,7 @@
 
 Effective Date: June 24, 2017
 
-At LED Flashlight No ADS we recognize that privacy is important. This Privacy Policy ("Policy") applies to your use of the LED Flashlight No ADS + LED applications on all platforms (the "Application" or "Applications"), the related services we provide ("Services") and the Site.
+At LED Flashlight No ADS we recognize that privacy is important. This Privacy Policy ("Policy") applies to your use of the LED Flashlight No ADS applications on all platforms (the "Application" or "Applications"), the related services we provide ("Services") and the Site.
 
 LED Flashlight No ADS ("TF," "us" or "we") has created this Policy to explain our privacy practices so you will understand what information about you is collected, used and disclosed with respect to the Applications, the Services and the Site.
 
